@@ -17,7 +17,7 @@
     }
 
     #menu {
-      height: 50px;
+      height: 30px;
       display: flex;
       align-items: center;
       padding: 0 16px;
@@ -31,13 +31,13 @@
   </style>
 </head>
 <body>
-  <div id="app">
-    <nav id="menu">
-      <!-- Menu items will go here later -->
-    </nav>
 
-    <div id="editor"></div>
+  <div id="menu" style="padding: 10px; color: white; display: flex; gap: 10px;">
+    <button id="toggleLock">Lock Editor</button>
+  <button id="openFile">Open File</button>
   </div>
+
+  <div id="editor"></div>
 
   <script type="module" src="/src/main.ts"></script>
 </body>
