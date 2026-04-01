@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JoliCode</title>
+  <style>
+    html, body, #editor {
+      margin: 0;
+      height: 100%;
+      width: 100%;
+    }
+
+    #app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    #menu {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      padding: 0 16px;
+      background: #f5f5f5;
+      border-bottom: 1px solid #ddd;
+    }
+
+    #editor {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <nav id="menu">
+      <!-- Menu items will go here later -->
+    </nav>
+
+    <div id="editor"></div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
